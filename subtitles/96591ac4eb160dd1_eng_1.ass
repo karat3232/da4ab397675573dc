@@ -1,0 +1,367 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.26,0:00:10.01,Default,,0,0,0,,Let's see, what should\NI wear for the party?
+Dialogue: 0,0:00:11.76,0:00:15.01,Default,,0,0,0,,Er... I'm afraid the others\Nhave already set out.
+Dialogue: 0,0:00:15.02,0:00:17.02,Default,,0,0,0,,The hell'd you say?!
+Dialogue: 0,0:00:18.19,0:01:45.15,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:01:49.23,0:01:52.19,Default,,0,0,0,,Are you sure it was okay\Nto leave Charlotte behind?
+Dialogue: 0,0:01:52.20,0:01:54.91,Default,,0,0,0,,We couldn't exactly leave\Nthe house unguarded.
+Dialogue: 0,0:01:54.99,0:01:57.49,Default,,0,0,0,,Well, I suppose...
+Dialogue: 0,0:01:57.99,0:02:00.24,Default,,0,0,0,,I'll be sure to bring her back a gift.
+Dialogue: 0,0:02:02.00,0:02:04.25,Default,,0,0,0,,Lord Ars, are you all right?
+Dialogue: 0,0:02:04.25,0:02:05.75,Default,,0,0,0,,Y-Yes!
+Dialogue: 0,0:02:06.50,0:02:09.50,Default,,0,0,0,,I wasn't expecting an invitation\Nfrom Prince Couran...
+Dialogue: 0,0:02:10.26,0:02:13.51,Default,,0,0,0,,He could be the next governor\Nof Missian Province.
+Dialogue: 0,0:02:13.51,0:02:16.51,Default,,0,0,0,,What does he want with a\Ncommon rural lord like me?!
+Dialogue: 0,0:02:17.76,0:02:22.26,Default,,0,0,0,,M-May I ask the occasion of today's party?
+Dialogue: 0,0:02:22.77,0:02:26.48,Default,,0,0,0,,Prince Couran has apparently\Ninvited powerful nobles
+Dialogue: 0,0:02:26.48,0:02:30.23,Default,,0,0,0,,and lords from all around\NPrince Couran's city, Semplar.
+Dialogue: 0,0:02:30.23,0:02:35.24,Default,,0,0,0,,He probably wants to meet everyone\Nbefore the war to raise morale.
+Dialogue: 0,0:02:35.74,0:02:38.74,Default,,0,0,0,,In other words,\Nit'll be a mess of elite city folk.
+Dialogue: 0,0:02:39.49,0:02:41.99,Default,,0,0,0,,I've gotta be careful not to screw up!
+Dialogue: 0,0:02:42.75,0:02:45.75,Default,,0,0,0,,Hey, you can see Semplar from here!
+Dialogue: 0,0:02:48.00,0:02:50.04,Default,,0,0,0,,It's so big!
+Dialogue: 0,0:02:52.88,0:02:56.51,Default,,0,0,0,,And Castle Semplar sits atop that hill.
+Dialogue: 0,0:02:56.76,0:03:01.27,Default,,0,0,0,,The city truly looks the part\Nof Missian's trade capital.
+Dialogue: 0,0:03:01.27,0:03:03.27,Default,,0,0,0,,It's spectacular!
+Dialogue: 0,0:03:04.52,0:03:09.73,Default,,0,0,0,,We'll have to work hard to\Nget Lamberg to this level.
+Dialogue: 0,0:03:10.19,0:03:14.99,Default,,0,0,0,,Tonight's party is a rare opportunity\Nto get your name out there.
+Dialogue: 0,0:03:14.99,0:03:16.99,Default,,0,0,0,,I hope we can take advantage of that.
+Dialogue: 0,0:03:17.49,0:03:18.24,Default,,0,0,0,,Yes!
+Dialogue: 0,0:03:33.76,0:03:35.51,Default,,0,0,0,,Who is that child?
+Dialogue: 0,0:03:35.51,0:03:37.01,Default,,0,0,0,,Haven't seen him before.
+Dialogue: 0,0:03:40.01,0:03:43.51,Default,,0,0,0,,They're all staring!\NIt's because I'm such a bumpkin!
+Dialogue: 0,0:03:43.52,0:03:44.52,Default,,0,0,0,,Lord Lumeire!
+Dialogue: 0,0:03:45.02,0:03:46.77,Default,,0,0,0,,It's been too long.
+Dialogue: 0,0:03:46.77,0:03:48.52,Default,,0,0,0,,Have you been doing well?
+Dialogue: 0,0:03:48.52,0:03:51.48,Default,,0,0,0,,I have. You also seem well.
+Dialogue: 0,0:03:51.48,0:03:55.48,Default,,0,0,0,,Lumeire, I've heard\Ntales of your fine deeds!
+Dialogue: 0,0:03:55.49,0:03:57.74,Default,,0,0,0,,Ah, Lumeire!
+Dialogue: 0,0:03:57.99,0:04:01.49,Default,,0,0,0,,Lord Lumeire is just\Nas influential as I thought.
+Dialogue: 0,0:04:02.74,0:04:03.49,Default,,0,0,0,,Ars!
+Dialogue: 0,0:04:03.74,0:04:04.74,Default,,0,0,0,,Come here!
+Dialogue: 0,0:04:07.00,0:04:09.00,Default,,0,0,0,,You're a lord as well, remember?
+Dialogue: 0,0:04:09.00,0:04:10.25,Default,,0,0,0,,Hold your head high!
+Dialogue: 0,0:04:10.92,0:04:16.76,Default,,0,0,0,,Allow me to introduce the lord of Lamberg\Nin my Canarre District, Ars Louvent.
+Dialogue: 0,0:04:16.76,0:04:19.01,Default,,0,0,0,,I-It's a pleasure to meet you.
+Dialogue: 0,0:04:19.01,0:04:21.76,Default,,0,0,0,,My, what a fine greeting from one so young.
+Dialogue: 0,0:04:24.77,0:04:25.77,Default,,0,0,0,,He's coming.
+Dialogue: 0,0:04:42.99,0:04:44.74,Default,,0,0,0,,Arise!
+Dialogue: 0,0:04:47.00,0:04:48.75,Default,,0,0,0,,That man is Prince Couran...
+Dialogue: 0,0:04:52.00,0:04:54.50,Default,,0,0,0,,Wh-What incredible stats!
+Dialogue: 0,0:04:54.50,0:04:57.50,Default,,0,0,0,,They're definitely befitting\Nof a ruler of this land.
+Dialogue: 0,0:04:58.26,0:05:01.26,Default,,0,0,0,,I can see why Lord Lumeire\Nchose to side with him.
+Dialogue: 0,0:05:03.01,0:05:07.27,Default,,0,0,0,,But... they say his younger brother,\NVasmarque, is even more impressive...
+Dialogue: 0,0:05:08.02,0:05:10.27,Default,,0,0,0,,Just how amazing must he be?
+Dialogue: 0,0:05:10.77,0:05:12.73,Default,,0,0,0,,It might not be purely about stats.
+Dialogue: 0,0:05:12.98,0:05:17.99,Default,,0,0,0,,There may be some other reason\Nthey're pushing the younger Prince Vasmarque.
+Dialogue: 0,0:05:18.49,0:05:22.74,Default,,0,0,0,,Could someone be trying\Nto undermine Prince Couran?
+Dialogue: 0,0:05:23.74,0:05:26.99,Default,,0,0,0,,If so, there must be a\Ngreat darkness in play...
+Dialogue: 0,0:05:27.74,0:05:31.24,Default,,0,0,0,,Thank you all for coming\Nfrom your various territories.
+Dialogue: 0,0:05:32.00,0:05:34.75,Default,,0,0,0,,There's something I wish to tell you today.
+Dialogue: 0,0:05:35.25,0:05:41.26,Default,,0,0,0,,The death of my father has plunged\Nthe province of Missian into great danger.
+Dialogue: 0,0:05:42.01,0:05:47.02,Default,,0,0,0,,The root of that danger is\Nmy younger brother, Vasmarque,
+Dialogue: 0,0:05:47.01,0:05:51.76,Default,,0,0,0,,who seeks war to overturn the rightful\Nheir to the governorship-myself.
+Dialogue: 0,0:05:52.52,0:05:53.44,Default,,0,0,0,,Unfortunately,
+Dialogue: 0,0:05:53.69,0:05:59.99,Default,,0,0,0,,it's unlikely that Summerforth\Nwill step in to stave off disaster.
+Dialogue: 0,0:06:00.49,0:06:03.49,Default,,0,0,0,,Its power has waned in its\Ntwo hundred years of existence,
+Dialogue: 0,0:06:03.49,0:06:07.49,Default,,0,0,0,,and it no longer functions\Nas an empire should.
+Dialogue: 0,0:06:08.74,0:06:13.49,Default,,0,0,0,,There can be no restoring\Nsuch a degenerate reign.
+Dialogue: 0,0:06:14.75,0:06:19.25,Default,,0,0,0,,It is a universal truth that new eras are\Nforged through destruction and rebirth.
+Dialogue: 0,0:06:20.26,0:06:22.76,Default,,0,0,0,,A nation that has\Nbecome a relic of the past
+Dialogue: 0,0:06:22.76,0:06:26.76,Default,,0,0,0,,must be destroyed and remade anew!
+Dialogue: 0,0:06:27.51,0:06:30.51,Default,,0,0,0,,I intend to defeat Vasmarque,
+Dialogue: 0,0:06:31.02,0:06:33.27,Default,,0,0,0,,unite Missian Province,
+Dialogue: 0,0:06:33.27,0:06:35.27,Default,,0,0,0,,and create the nation of Missian!
+Dialogue: 0,0:06:36.48,0:06:37.98,Default,,0,0,0,,The nation of Missian?
+Dialogue: 0,0:06:37.98,0:06:40.73,Default,,0,0,0,,So... he wants to declare independence?
+Dialogue: 0,0:06:40.73,0:06:42.98,Default,,0,0,0,,I had no idea.
+Dialogue: 0,0:06:43.49,0:06:46.49,Default,,0,0,0,,Win the war and forge a nation...
+Dialogue: 0,0:06:46.49,0:06:49.49,Default,,0,0,0,,Sadly, such things\Nare easier said than done.
+Dialogue: 0,0:06:50.24,0:06:55.25,Default,,0,0,0,,Yet this room is full of talented\Npeople of whom I can be proud.
+Dialogue: 0,0:06:55.75,0:07:00.51,Default,,0,0,0,,I know that if we work together,\Nthere is nothing we cannot achieve.
+Dialogue: 0,0:07:01.51,0:07:05.01,Default,,0,0,0,,Will you join me in seizing victory?!
+Dialogue: 0,0:07:05.01,0:07:08.51,Default,,0,0,0,,Yes!
+Dialogue: 0,0:07:10.51,0:07:15.27,Default,,0,0,0,,I'd like to introduce someone who\Nrecently performed a magnificent deed.
+Dialogue: 0,0:07:15.77,0:07:19.48,Default,,0,0,0,,Lord of Lamberg, Ars Louvent!\NStep forward!
+Dialogue: 0,0:07:19.48,0:07:20.73,Default,,0,0,0,,M-Me?!
+Dialogue: 0,0:07:20.73,0:07:21.73,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:07:21.73,0:07:22.73,Default,,0,0,0,,Take the stage!
+Dialogue: 0,0:07:25.24,0:07:27.99,Default,,0,0,0,,I-It's a pleasure to\Nmake your acquaintance.
+Dialogue: 0,0:07:27.99,0:07:29.49,Default,,0,0,0,,I am Ars Louvent!
+Dialogue: 0,0:07:29.99,0:07:32.49,Default,,0,0,0,,I am Couran Salemakhia!
+Dialogue: 0,0:07:33.00,0:07:36.50,Default,,0,0,0,,Come stand beside me\Nand let everyone see you!
+Dialogue: 0,0:07:37.00,0:07:37.75,Default,,0,0,0,,Yes, my lord!
+Dialogue: 0,0:07:41.75,0:07:44.00,Default,,0,0,0,,In an act of true cowardice,
+Dialogue: 0,0:07:44.01,0:07:48.76,Default,,0,0,0,,Vasmarque created a counterfeit pact\Nto bring Plena District into his fold.
+Dialogue: 0,0:07:49.51,0:07:54.27,Default,,0,0,0,,However, Ars here saw\Nthrough Vasmarque's trick
+Dialogue: 0,0:07:54.27,0:07:58.52,Default,,0,0,0,,and brought Plena\Nback to us bloodlessly.
+Dialogue: 0,0:07:59.02,0:08:00.73,Default,,0,0,0,,That child did?
+Dialogue: 0,0:08:01.48,0:08:03.48,Default,,0,0,0,,Age is of no consequence!
+Dialogue: 0,0:08:03.73,0:08:06.98,Default,,0,0,0,,What matters is accomplishments.
+Dialogue: 0,0:08:07.49,0:08:11.24,Default,,0,0,0,,Ars has done more than anyone here.
+Dialogue: 0,0:08:11.74,0:08:14.24,Default,,0,0,0,,I'd like you all to give him\Na round of applause!
+Dialogue: 0,0:08:23.00,0:08:25.25,Default,,0,0,0,,Th-Thank you so much!
+Dialogue: 0,0:08:31.76,0:08:33.01,Default,,0,0,0,,This is delicious!
+Dialogue: 0,0:08:33.26,0:08:36.01,Default,,0,0,0,,I wish Charlotte could have had some...
+Dialogue: 0,0:08:37.27,0:08:39.02,Default,,0,0,0,,I'll bring some to Lord Ars.
+Dialogue: 0,0:08:40.27,0:08:41.98,Default,,0,0,0,,You're taking that much?
+Dialogue: 0,0:08:43.73,0:08:47.73,Default,,0,0,0,,He's spent so much time meeting people,\Nhe hasn't eaten anything.
+Dialogue: 0,0:08:48.99,0:08:49.99,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:08:50.49,0:08:52.99,Default,,0,0,0,,Perhaps it's time for you to eat?
+Dialogue: 0,0:08:54.74,0:08:56.74,Default,,0,0,0,,A-Are you all right?
+Dialogue: 0,0:08:57.00,0:08:59.75,Default,,0,0,0,,I'm going to get some fresh air.
+Dialogue: 0,0:09:07.26,0:09:10.26,Default,,0,0,0,,A lord can't just\Nprotect his own territory.
+Dialogue: 0,0:09:10.26,0:09:12.26,Default,,0,0,0,,He also has to socialize.
+Dialogue: 0,0:09:12.26,0:09:13.51,Default,,0,0,0,,It's rough.
+Dialogue: 0,0:09:14.26,0:09:15.51,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:09:15.76,0:09:16.76,Default,,0,0,0,,You look down.
+Dialogue: 0,0:09:16.77,0:09:20.02,Default,,0,0,0,,Prince Couran!\NWh-What are you doing here?
+Dialogue: 0,0:09:20.02,0:09:22.52,Default,,0,0,0,,I wanted to talk to you, man to man.
+Dialogue: 0,0:09:22.98,0:09:24.48,Default,,0,0,0,,To me?
+Dialogue: 0,0:09:24.73,0:09:28.73,Default,,0,0,0,,I hear you're bringing together\Ntalented retainers and doing great things.
+Dialogue: 0,0:09:29.49,0:09:32.74,Default,,0,0,0,,I rarely hear Lumeire\Nspeak so highly of anyone.
+Dialogue: 0,0:09:33.24,0:09:36.74,Default,,0,0,0,,You're a gifted man\Nwith a good eye, aren't you?
+Dialogue: 0,0:09:36.74,0:09:40.74,Default,,0,0,0,,No, it's my subordinates\Nwho are amazing, not me.
+Dialogue: 0,0:09:41.75,0:09:44.50,Default,,0,0,0,,That's exactly why\NI wanted to ask you this.
+Dialogue: 0,0:09:45.00,0:09:47.50,Default,,0,0,0,,You spoke with my subordinates earlier.
+Dialogue: 0,0:09:47.50,0:09:50.75,Default,,0,0,0,,What did you think of\Nthe men I'm so proud of?
+Dialogue: 0,0:09:54.76,0:09:57.26,Default,,0,0,0,,I appraised them all earlier...
+Dialogue: 0,0:10:00.02,0:10:03.77,Default,,0,0,0,,To be honest, there was\Nno one who caught my eye.
+Dialogue: 0,0:10:04.23,0:10:05.73,Default,,0,0,0,,Wh-What do I say?
+Dialogue: 0,0:10:08.98,0:10:09.98,Default,,0,0,0,,I'm sorry!
+Dialogue: 0,0:10:10.99,0:10:13.74,Default,,0,0,0,,I didn't see anyone particularly talented.
+Dialogue: 0,0:10:14.49,0:10:15.99,Default,,0,0,0,,So you're saying...
+Dialogue: 0,0:10:18.74,0:10:22.49,Default,,0,0,0,,your subordinates are\Nmore talented than mine?
+Dialogue: 0,0:10:26.00,0:10:27.25,Default,,0,0,0,,I am!
+Dialogue: 0,0:10:34.51,0:10:36.76,Default,,0,0,0,,I like your honesty.
+Dialogue: 0,0:10:36.76,0:10:38.51,Default,,0,0,0,,You're right.
+Dialogue: 0,0:10:39.77,0:10:43.77,Default,,0,0,0,,They're all good men,\Nloyal and highly motivated.
+Dialogue: 0,0:10:43.77,0:10:47.48,Default,,0,0,0,,Yet they seem to be lacking\Nin the area of raw talent.
+Dialogue: 0,0:10:47.98,0:10:51.23,Default,,0,0,0,,Hearing it from you\Njust confirms it for me.
+Dialogue: 0,0:10:51.74,0:10:56.25,Default,,0,0,0,,Indeed, with these men alone,\Nthe battle ahead may be hard to win.
+Dialogue: 0,0:10:56.24,0:10:57.74,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:10:58.24,0:11:01.49,Default,,0,0,0,,The other side has no\Nshortage of clever men.
+Dialogue: 0,0:11:02.50,0:11:05.75,Default,,0,0,0,,We have the stronger military\Nand greater funds,
+Dialogue: 0,0:11:05.92,0:11:09.76,Default,,0,0,0,,but that means little in the hands\Nof mediocre leaders.
+Dialogue: 0,0:11:09.75,0:11:11.50,Default,,0,0,0,,Th-That's awful...
+Dialogue: 0,0:11:13.01,0:11:19.02,Default,,0,0,0,,That's why I was all the more pleased\Nto hear of your recent triumph.
+Dialogue: 0,0:11:20.26,0:11:23.26,Default,,0,0,0,,I'm happy to have a new outstanding talent.
+Dialogue: 0,0:11:23.77,0:11:26.52,Default,,0,0,0,,I've got high hopes for you.
+Dialogue: 0,0:11:27.02,0:11:28.48,Default,,0,0,0,,Y-Yes, my lord...
+Dialogue: 0,0:11:28.98,0:11:33.23,Default,,0,0,0,,If you perform well and\Nwe win the upcoming war...
+Dialogue: 0,0:11:33.74,0:11:34.99,Default,,0,0,0,,Let me see...
+Dialogue: 0,0:11:36.49,0:11:38.74,Default,,0,0,0,,I'll make you the headman of Canarre.
+Dialogue: 0,0:11:38.99,0:11:41.24,Default,,0,0,0,,Huh? What did you say?
+Dialogue: 0,0:11:41.99,0:11:45.24,Default,,0,0,0,,I'll promote you to Canarre's headman.
+Dialogue: 0,0:11:45.25,0:11:48.00,Default,,0,0,0,,It's only natural you be rewarded\Nfor your accomplishments.
+Dialogue: 0,0:11:48.00,0:11:52.00,Default,,0,0,0,,M-M-Me?\NHeadman of Canarre?!
+Dialogue: 0,0:11:52.50,0:11:56.00,Default,,0,0,0,,What are you talking about?\NWh-What about Lord Lumeire?
+Dialogue: 0,0:11:56.01,0:12:01.02,Default,,0,0,0,,I've been planning on giving him\Na larger territory for a while.
+Dialogue: 0,0:12:01.01,0:12:04.26,Default,,0,0,0,,He's one of the few retainers\NI can really put my faith in.
+Dialogue: 0,0:12:04.52,0:12:05.77,Default,,0,0,0,,B-But...
+Dialogue: 0,0:12:05.77,0:12:08.02,Default,,0,0,0,,I'm counting on you, Ars.
+Dialogue: 0,0:12:08.27,0:12:09.73,Default,,0,0,0,,Prince Couran...
+Dialogue: 0,0:12:13.48,0:12:14.23,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:12:14.99,0:12:16.74,Default,,0,0,0,,Could I have your retainers?
+Dialogue: 0,0:12:17.74,0:12:21.74,Default,,0,0,0,,C-C-Certainly not!\NThey're very important to me!
+Dialogue: 0,0:12:21.74,0:12:24.16,Default,,0,0,0,,I can't give them away,\Nnot even to you, Prince Couran!
+Dialogue: 0,0:12:24.75,0:12:26.75,Default,,0,0,0,,I thought you'd say that.
+Dialogue: 0,0:12:26.75,0:12:29.50,Default,,0,0,0,,Join my next war council, would you?
+Dialogue: 0,0:12:29.50,0:12:30.50,Default,,0,0,0,,War council?
+Dialogue: 0,0:12:31.00,0:12:33.75,Default,,0,0,0,,I want you to be there\Nwith your subordinates.
+Dialogue: 0,0:12:33.75,0:12:35.75,Default,,0,0,0,,I want to hear your opinions.
+Dialogue: 0,0:12:36.76,0:12:37.76,Default,,0,0,0,,And...
+Dialogue: 0,0:12:39.76,0:12:43.76,Default,,0,0,0,,I want you to use that eye of yours\Nto help me find talented people.
+Dialogue: 0,0:12:45.02,0:12:46.02,Default,,0,0,0,,Well, see you later.
+Dialogue: 0,0:12:50.77,0:12:54.48,Default,,0,0,0,,Prince Couran is counting on me?
+Dialogue: 0,0:12:56.74,0:12:58.99,Default,,0,0,0,,I want to live up to his expectations.
+Dialogue: 0,0:12:59.99,0:13:00.99,Default,,0,0,0,,I'm going to work hard!
+Dialogue: 0,0:13:02.74,0:13:07.12,Default,,0,0,0,,It appears someone foiled\Nour plot in Plena.
+Dialogue: 0,0:13:07.75,0:13:08.50,Default,,0,0,0,,Oh?
+Dialogue: 0,0:13:09.71,0:13:15.01,Default,,0,0,0,,It's a shame we were unable to get Couran's\Nforces to wear each other down fighting,
+Dialogue: 0,0:13:15.50,0:13:18.00,Default,,0,0,0,,but it's not a significant loss.
+Dialogue: 0,0:13:18.22,0:13:23.23,Default,,0,0,0,,We've already acquired more magistones\Nthan expected from Plena.
+Dialogue: 0,0:13:23.43,0:13:28.19,Default,,0,0,0,,Even if war erupts now,\Nthey stand no chance against us.
+Dialogue: 0,0:13:29.27,0:13:34.48,Default,,0,0,0,,They seem to lack talented commanders\Noutside of Prince Couran himself.
+Dialogue: 0,0:13:34.48,0:13:37.73,Default,,0,0,0,,We also have more officers and infantry,
+Dialogue: 0,0:13:37.73,0:13:40.23,Default,,0,0,0,,so a loss is highly unlikely.
+Dialogue: 0,0:13:40.24,0:13:41.49,Default,,0,0,0,,"Highly unlikely"?
+Dialogue: 0,0:13:43.24,0:13:46.49,Default,,0,0,0,,I don't fight unless victory is guaranteed.
+Dialogue: 0,0:13:46.99,0:13:50.37,Default,,0,0,0,,I require a 100% chance of winning.
+Dialogue: 0,0:13:52.75,0:13:53.50,Default,,0,0,0,,S-Sir...
+Dialogue: 0,0:13:54.00,0:13:57.75,Default,,0,0,0,,By the way, Tomas,\Nwhere is Mireille now?
+Dialogue: 0,0:13:58.01,0:14:00.51,Default,,0,0,0,,What?\NHow should I know?!
+Dialogue: 0,0:14:00.51,0:14:03.51,Default,,0,0,0,,She's probably drunk\Nherself to death by now!
+Dialogue: 0,0:14:03.51,0:14:05.76,Default,,0,0,0,,I'll leave the past in the past.
+Dialogue: 0,0:14:06.10,0:14:08.52,Default,,0,0,0,,I wish to have her on my side.
+Dialogue: 0,0:14:08.52,0:14:10.77,Default,,0,0,0,,You can't be serious, Prince Vasmarque!
+Dialogue: 0,0:14:10.77,0:14:13.02,Default,,0,0,0,,To take that wretch as a retainer...
+Dialogue: 0,0:14:13.77,0:14:16.23,Default,,0,0,0,,Her skills are more than adequate.
+Dialogue: 0,0:14:16.48,0:14:21.24,Default,,0,0,0,,They are, but she's become\Na pathetic drunkard.
+Dialogue: 0,0:14:21.24,0:14:24.49,Default,,0,0,0,,No noble anywhere would ever hire her!
+Dialogue: 0,0:14:25.74,0:14:26.99,Default,,0,0,0,,You think not?
+Dialogue: 0,0:14:28.49,0:14:30.24,Default,,0,0,0,,I hope you're right.
+Dialogue: 0,0:14:33.08,0:14:35.67,Default,,0,0,0,,We're invited to Couran's war council?
+Dialogue: 0,0:14:35.75,0:14:37.50,Default,,0,0,0,,Prince Couran, please!
+Dialogue: 0,0:14:38.00,0:14:39.50,Default,,0,0,0,,Here, a gift from Semplar.
+Dialogue: 0,0:14:39.76,0:14:44.77,Default,,0,0,0,,He apparently wants us to sit\Nin on his strategy meetings.
+Dialogue: 0,0:14:45.76,0:14:47.76,Default,,0,0,0,,That's pretty awesome.
+Dialogue: 0,0:14:47.76,0:14:52.26,Default,,0,0,0,,He also asked me to find\Ntalented people for him, but...
+Dialogue: 0,0:14:52.77,0:14:57.98,Default,,0,0,0,,Rietz, do you know of a more\Nefficient way to look for talent?
+Dialogue: 0,0:14:58.48,0:15:01.98,Default,,0,0,0,,Well, we could always ask Shadow...
+Dialogue: 0,0:15:01.99,0:15:03.49,Default,,0,0,0,,You mean Famme?
+Dialogue: 0,0:15:03.49,0:15:06.99,Default,,0,0,0,,They might have pertinent intelligence.
+Dialogue: 0,0:15:08.99,0:15:10.74,Default,,0,0,0,,Talented people, eh?
+Dialogue: 0,0:15:10.74,0:15:14.24,Default,,0,0,0,,Well, I could probably go looking.
+Dialogue: 0,0:15:14.25,0:15:16.50,Default,,0,0,0,,We'd appreciate it very much!
+Dialogue: 0,0:15:16.50,0:15:21.00,Default,,0,0,0,,What's the penalty if I accidentally\Nintroduce you to a real loser?
+Dialogue: 0,0:15:21.00,0:15:23.25,Default,,0,0,0,,There's no penalty, of course!
+Dialogue: 0,0:15:23.26,0:15:27.51,Default,,0,0,0,,But if you find someone talented,\NI'll add twenty gold to your price!
+Dialogue: 0,0:15:27.51,0:15:29.76,Default,,0,0,0,,So it's okay if I fail?
+Dialogue: 0,0:15:29.76,0:15:31.01,Default,,0,0,0,,That's a nice, easy job.
+Dialogue: 0,0:15:31.77,0:15:34.77,Default,,0,0,0,,B-But I'd like you to do your best\Nto find someone good!
+Dialogue: 0,0:15:35.77,0:15:37.27,Default,,0,0,0,,I'm just kidding.
+Dialogue: 0,0:15:37.27,0:15:39.48,Default,,0,0,0,,I swear I'll only bring you the best.
+Dialogue: 0,0:15:39.73,0:15:40.98,Default,,0,0,0,,Please do!
+Dialogue: 0,0:15:42.48,0:15:44.48,Default,,0,0,0,,Isn't that nice, Lord Ars?
+Dialogue: 0,0:15:44.49,0:15:44.99,Default,,0,0,0,,Yes!
+Dialogue: 0,0:15:44.99,0:15:48.74,Default,,0,0,0,,Hope he doesn't bring us a real weirdo.
+Dialogue: 0,0:15:48.74,0:15:49.74,Default,,0,0,0,,Charlotte!
+Dialogue: 0,0:15:53.00,0:15:54.50,Default,,0,0,0,,Lord Ars!\NAre you all right?!
+Dialogue: 0,0:15:54.75,0:15:56.25,Default,,0,0,0,,Ow, ow, ow...
+Dialogue: 0,0:15:57.00,0:15:59.25,Default,,0,0,0,,Sorry 'bout that!\NYou okay?
+Dialogue: 0,0:16:00.50,0:16:02.50,Default,,0,0,0,,No, I'm sorry.
+Dialogue: 0,0:16:03.01,0:16:05.01,Default,,0,0,0,,Bumping into Lord Ars...
+Dialogue: 0,0:16:05.26,0:16:07.01,Default,,0,0,0,,Utterly unforgivable.
+Dialogue: 0,0:16:12.76,0:16:16.51,Default,,0,0,0,,I'm sorry!\NWe're not open just yet!
+Dialogue: 0,0:16:17.27,0:16:20.48,Default,,0,0,0,,Oh, I'm not here to eat.
+Dialogue: 0,0:16:20.73,0:16:24.48,Default,,0,0,0,,I want me a job here, little boy.
+Dialogue: 0,0:16:30.24,0:16:31.49,Default,,0,0,0,,Hey, Mireille!
+Dialogue: 0,0:16:31.99,0:16:33.99,Default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:16:34.49,0:16:36.49,Default,,0,0,0,,And... who are you again?
+Dialogue: 0,0:16:36.75,0:16:38.25,Default,,0,0,0,,You know each other?
+Dialogue: 0,0:16:38.25,0:16:42.25,Default,,0,0,0,,We saw a lot of each other at the bar\Nwhen I lived out in the sticks.
+Dialogue: 0,0:16:43.25,0:16:45.00,Default,,0,0,0,,Oh, so we're drinkin' buddies?
+Dialogue: 0,0:16:45.01,0:16:47.01,Default,,0,0,0,,Give a girl a break, then.
+Dialogue: 0,0:16:47.01,0:16:49.51,Default,,0,0,0,,I'm kinda homeless and broke right now.
+Dialogue: 0,0:16:49.51,0:16:52.51,Default,,0,0,0,,Mind if I work here for room and board?
+Dialogue: 0,0:16:52.51,0:16:54.01,Default,,0,0,0,,Yeah, right!
+Dialogue: 0,0:16:54.01,0:16:58.01,Default,,0,0,0,,How many drinks do you already owe me?!
+Dialogue: 0,0:16:58.02,0:17:00.02,Default,,0,0,0,,Aw, don't be mean.
+Dialogue: 0,0:17:00.02,0:17:02.48,Default,,0,0,0,,Don't wanna see me drop dead\Nin the streets, do ya?
+Dialogue: 0,0:17:02.48,0:17:04.23,Default,,0,0,0,,Just get out now!
+Dialogue: 0,0:17:04.23,0:17:06.23,Default,,0,0,0,,I think it's just fine!
+Dialogue: 0,0:17:06.74,0:17:08.49,Default,,0,0,0,,She's a very interesting person,
+Dialogue: 0,0:17:08.49,0:17:10.99,Default,,0,0,0,,and I'd love to have\Nmore help on the floor!
+Dialogue: 0,0:17:10.99,0:17:11.74,Default,,0,0,0,,What?!
+Dialogue: 0,0:17:12.74,0:17:14.49,Default,,0,0,0,,The hell are you thinking?
+Dialogue: 0,0:17:14.49,0:17:17.74,Default,,0,0,0,,Nothing good will come\Nfrom hiring this lush!
+Dialogue: 0,0:17:18.50,0:17:21.25,Default,,0,0,0,,No worries!\NLeave it to me.
+Dialogue: 0,0:17:21.75,0:17:23.75,Default,,0,0,0,,My name's Lynn!
+Dialogue: 0,0:17:23.75,0:17:26.00,Default,,0,0,0,,I look forward to working with you!
+Dialogue: 0,0:17:26.26,0:17:29.26,Default,,0,0,0,,Hey, you mean it?\NYeah!
+Dialogue: 0,0:17:31.01,0:17:33.51,Default,,0,0,0,,There ya go!
+Dialogue: 0,0:17:33.51,0:17:36.01,Default,,0,0,0,,Hey, that's not what I ordered!
+Dialogue: 0,0:17:36.01,0:17:37.76,Default,,0,0,0,,Huh?\NThat so?
+Dialogue: 0,0:17:37.77,0:17:39.52,Default,,0,0,0,,I got the wrong thing, too!
+Dialogue: 0,0:17:40.77,0:17:42.52,Default,,0,0,0,,Don't drink on the job!
+Dialogue: 0,0:17:44.48,0:17:46.48,Default,,0,0,0,,Boy, what a day!
+Dialogue: 0,0:17:46.48,0:17:48.73,Default,,0,0,0,,You did nothing but screw up!
+Dialogue: 0,0:17:48.74,0:17:49.49,Default,,0,0,0,,Now, now...
+Dialogue: 0,0:17:49.49,0:17:51.49,Default,,0,0,0,,C'mon, it's my first day.
+Dialogue: 0,0:17:51.49,0:17:55.24,Default,,0,0,0,,Now, where's my free meal?\NI'm starvin' here.
+Dialogue: 0,0:17:55.49,0:17:59.24,Default,,0,0,0,,You get your free meals\Nafter you do your job properly!
+Dialogue: 0,0:17:59.25,0:18:00.00,Default,,0,0,0,,Stingy!
+Dialogue: 0,0:18:00.00,0:18:02.75,Default,,0,0,0,,Owner, I'm also hungry!
+Dialogue: 0,0:18:02.75,0:18:05.50,Default,,0,0,0,,Lynn, don't indulge this slob.
+Dialogue: 0,0:18:06.75,0:18:08.00,Default,,0,0,0,,Fine!
+Dialogue: 0,0:18:08.01,0:18:09.51,Default,,0,0,0,,I'll whip something up.
+Dialogue: 0,0:18:09.51,0:18:11.51,Default,,0,0,0,,Thanks so much!
+Dialogue: 0,0:18:14.51,0:18:18.76,Default,,0,0,0,,How did you make a living\Nbefore now, Mireille?
+Dialogue: 0,0:18:19.77,0:18:21.69,Default,,0,0,0,,I'm something of a wanderer.
+Dialogue: 0,0:18:21.69,0:18:24.74,Default,,0,0,0,,I travel, take odd jobs,\Nand look for good booze.
+Dialogue: 0,0:18:24.73,0:18:27.98,Default,,0,0,0,,Really? Then what did you do before that?
+Dialogue: 0,0:18:28.73,0:18:32.23,Default,,0,0,0,,It's not smart to go prying\Ninto a lady's past, y'know,
+Dialogue: 0,0:18:32.24,0:18:33.24,Default,,0,0,0,,little boy!
+Dialogue: 0,0:18:33.74,0:18:36.99,Default,,0,0,0,,You keep calling me "little boy."
+Dialogue: 0,0:18:36.99,0:18:38.74,Default,,0,0,0,,Do I really look like a guy to you?
+Dialogue: 0,0:18:38.74,0:18:40.49,Default,,0,0,0,,Yeah, for sure.
+Dialogue: 0,0:18:41.25,0:18:43.00,Default,,0,0,0,,Not that it matters or anything.
+Dialogue: 0,0:18:44.25,0:18:45.75,Default,,0,0,0,,Ah, well!
+Dialogue: 0,0:18:47.00,0:18:51.00,Default,,0,0,0,,Since you're such a cute little fella,\NI'll spill a few beans.
+Dialogue: 0,0:18:51.63,0:18:55.51,Default,,0,0,0,,I've got a real jerk\Nfor a little brother, y'see?
+Dialogue: 0,0:18:56.01,0:19:00.01,Default,,0,0,0,,He and I used to serve\Nthis old guy together.
+Dialogue: 0,0:19:01.02,0:19:05.27,Default,,0,0,0,,But I heard recently\Nthat he kicked the bucket.
+Dialogue: 0,0:19:05.77,0:19:06.98,Default,,0,0,0,,It's kinda sad.
+Dialogue: 0,0:19:07.65,0:19:09.49,Default,,0,0,0,,What was the man you served like?
+Dialogue: 0,0:19:10.23,0:19:13.73,Default,,0,0,0,,Kinda absent-minded, but fun to be around.
+Dialogue: 0,0:19:14.15,0:19:18.99,Default,,0,0,0,,We were poor as heck,\Nbut he believed in us.
+Dialogue: 0,0:19:19.24,0:19:20.49,Default,,0,0,0,,Um...
+Dialogue: 0,0:19:20.99,0:19:23.49,Default,,0,0,0,,I think his name was Amador Salemakhia.
+Dialogue: 0,0:19:24.50,0:19:28.75,Default,,0,0,0,,Amador Salemakhia was\Nthe governor of Missian.
+Dialogue: 0,0:19:29.25,0:19:32.00,Default,,0,0,0,,What a lousy lie!
+Dialogue: 0,0:19:33.51,0:19:38.01,Default,,0,0,0,,But who wants to stay\Nin the same place forever?
+Dialogue: 0,0:19:38.01,0:19:41.51,Default,,0,0,0,,I always end up getting bored and quitting.
+Dialogue: 0,0:19:41.52,0:19:45.02,Default,,0,0,0,,I've been a penniless wanderer ever since,
+Dialogue: 0,0:19:45.52,0:19:48.98,Default,,0,0,0,,but I get to enjoy all kinds\Nof local cuisines, so it's fun.
+Dialogue: 0,0:19:49.48,0:19:52.98,Default,,0,0,0,,Anyway, that's all of my story you get!
+Dialogue: 0,0:19:52.99,0:19:53.99,Default,,0,0,0,,Mireille!
+Dialogue: 0,0:19:54.90,0:19:59.74,Default,,0,0,0,,What would you say if I told you\NI know of an even better job for you?
+Dialogue: 0,0:20:01.49,0:20:02.74,Default,,0,0,0,,What?!
+Dialogue: 0,0:20:02.74,0:20:05.74,Default,,0,0,0,,Famme says he already\Nfound a good candidate!
+Dialogue: 0,0:20:05.75,0:20:07.75,Default,,0,0,0,,It hasn't even been a full day!
+Dialogue: 0,0:20:07.75,0:20:10.00,Default,,0,0,0,,He's going to bring them today...
+Dialogue: 0,0:20:10.75,0:20:12.00,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:20:12.00,0:20:16.25,Default,,0,0,0,,You have a visitor inquiring\Nabout a job with House Louvent.
+Dialogue: 0,0:20:17.01,0:20:18.01,Default,,0,0,0,,They're here!
+Dialogue: 0,0:20:18.76,0:20:22.26,Default,,0,0,0,,Just a day later?\NThis seems a little too fast...
+Dialogue: 0,0:20:22.26,0:20:25.26,Default,,0,0,0,,You can't find a great talent that quick.
+Dialogue: 0,0:20:25.77,0:20:27.77,Default,,0,0,0,,Let's just meet them and see.
+Dialogue: 0,0:20:33.23,0:20:34.73,Default,,0,0,0,,Hello there!
+Dialogue: 0,0:20:34.74,0:20:36.99,Default,,0,0,0,,This is who I wanted you to meet!!
+Dialogue: 0,0:20:40.24,0:20:41.74,Default,,0,0,0,,Heya!
+Dialogue: 0,0:20:41.74,0:20:43.74,Default,,0,0,0,,Haven't I seen her somewhere?
+Dialogue: 0,0:20:46.00,0:20:47.50,Default,,0,0,0,,The lady from yesterday!
+Dialogue: 0,0:20:48.00,0:20:49.75,Default,,0,0,0,,You know her?
+Dialogue: 0,0:20:49.75,0:20:51.75,Default,,0,0,0,,We bumped into each other in town!
+Dialogue: 0,0:20:55.51,0:20:58.01,Default,,0,0,0,,Sorry, I don't remember you at all!
+Dialogue: 0,0:20:58.01,0:20:59.76,Default,,0,0,0,,She's drunk!
+Dialogue: 0,0:20:59.76,0:21:02.01,Default,,0,0,0,,You're drinking again?
+Dialogue: 0,0:21:04.26,0:21:07.76,Default,,0,0,0,,You're not just foisting a\Ntroublemaker on us, are you?
+Dialogue: 0,0:21:08.02,0:21:09.23,Default,,0,0,0,,Nah!
+Dialogue: 0,0:21:09.23,0:21:12.73,Default,,0,0,0,,I think she's entirely on your level.
+Dialogue: 0,0:21:14.23,0:21:16.73,Default,,0,0,0,,Hey, so you're the lord of Lamberg?
+Dialogue: 0,0:21:16.74,0:21:18.99,Default,,0,0,0,,Yes, I'm Ars Louvent!
+Dialogue: 0,0:21:18.99,0:21:21.24,Default,,0,0,0,,I was wondering what you'd be like!
+Dialogue: 0,0:21:21.24,0:21:23.49,Default,,0,0,0,,So you're just a little guy, huh?
+Dialogue: 0,0:21:23.49,0:21:25.74,Default,,0,0,0,,I'm sorry to disappoint.
+Dialogue: 0,0:21:25.74,0:21:27.99,Default,,0,0,0,,Nah, it's totally cool if you're a kid.
+Dialogue: 0,0:21:28.50,0:21:31.00,Default,,0,0,0,,Seems like a pretty fun household, even.
+Dialogue: 0,0:21:31.75,0:21:34.50,Default,,0,0,0,,Well?\NYou wanna hire me?
+Dialogue: 0,0:21:35.25,0:21:36.00,Default,,0,0,0,,What's your name?
+Dialogue: 0,0:21:36.51,0:21:37.51,Default,,0,0,0,,Mireille!
+Dialogue: 0,0:21:38.26,0:21:42.01,Default,,0,0,0,,Even if Famme brought her here,\Ncould she possibly be...
+Dialogue: 0,0:21:42.51,0:21:45.01,Default,,0,0,0,,Let's check her out first.
+Dialogue: 0,0:21:47.27,0:21:49.27,Default,,0,0,0,,Th-These stats...
+Dialogue: 0,0:21:49.52,0:21:52.52,Default,,0,0,0,,Sh-She's a monster!
+Dialogue: 0,0:21:55.57,0:23:22.78,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:23:25.99,0:23:28.74,Default,,0,0,0,,Th-This new girl has incredible stats!
+Dialogue: 0,0:23:28.74,0:23:29.74,Default,,0,0,0,,What do I do, Rosell?!
+Dialogue: 0,0:23:29.74,0:23:32.49,Default,,0,0,0,,No, absolutely not!\NWe can't hire her!
+Dialogue: 0,0:23:32.50,0:23:33.25,Default,,0,0,0,,Why not?
+Dialogue: 0,0:23:33.25,0:23:36.25,Default,,0,0,0,,I don't want another\Nintimidating woman around here!
+Dialogue: 0,0:23:36.42,0:23:37.46,Default,,0,0,0,,That's your reasoning?!
+Dialogue: 0,0:23:37.58,0:23:39.33,Default,,0,0,0,,Next Time: "Mireille Grandione"
